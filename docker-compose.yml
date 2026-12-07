@@ -3,15 +3,15 @@ services:
     image: postgres:16
     restart: unless-stopped
     environment:
-      POSTGRES_USER: sendam
-      POSTGRES_PASSWORD: sendam
-      POSTGRES_DB: sendam
+      POSTGRES_USER: chann-pay-SendAm
+      POSTGRES_PASSWORD: chann-pay-SendAm
+      POSTGRES_DB: chann-pay-SendAm
     ports:
       - '5432:5432'
     volumes:
       - sendam_postgres_data:/var/lib/postgresql/data
     healthcheck:
-      test: ['CMD-SHELL', 'pg_isready -U sendam -d sendam']
+      test: ['CMD-SHELL', 'pg_isready -U chann-pay-SendAm -d chann-pay-SendAm']
       interval: 5s
       timeout: 5s
       retries: 10

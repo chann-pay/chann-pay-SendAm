@@ -2,7 +2,7 @@
 
 > **Closes #322, #227**
 >
-> This runbook covers the most common production failure modes for SendAm.
+> This runbook covers the most common production failure modes for chann-pay-SendAm.
 > Operators should follow each section top-to-bottom. All recovery actions
 > must be attributed in the audit log (`admin.incident.*` events) and
 > reviewed in a post-incident write-up within 48 hours of resolution.
@@ -562,7 +562,7 @@ Destructive migration rollbacks require a full restore from backup — see
 
 ### Internal P0 alert
 ```
-[P0 INCIDENT] SendAm production issue
+[P0 INCIDENT] chann-pay-SendAm production issue
 Time detected: <ISO timestamp>
 Symptoms: <brief description>
 Impact: <who is affected and how>
@@ -572,7 +572,7 @@ Status channel: #incidents
 
 ### User-facing outage message (WhatsApp broadcast — use sparingly)
 ```
-Hi {name} — we're aware of a temporary issue affecting SendAm payments.
+Hi {name} — we're aware of a temporary issue affecting chann-pay-SendAm payments.
 Our team is working to resolve it. Your funds are safe. We'll message
 you once everything is back to normal. Sorry for the disruption.
 ```
@@ -580,7 +580,7 @@ you once everything is back to normal. Sorry for the disruption.
 ### Regulatory notification template (consult legal before sending)
 ```
 To: <regulator contact>
-Subject: Incident notification — SendAm / EF-CHAIN
+Subject: Incident notification — chann-pay-SendAm / EF-CHAIN
 
 We are writing to notify you of an incident affecting our payment service
 on <date>. The incident was detected at <time>, and resolution was

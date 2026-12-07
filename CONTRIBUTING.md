@@ -1,6 +1,6 @@
-//# Contributing to SendAm
+//# Contributing to chann-pay-SendAm
 
-Thank you for your interest in contributing to SendAm. SendAm is an open-source WhatsApp-first payments MVP (Stellar, direct-custody wallets) focused on making blockchain payments easier for mobile-first users.
+Thank you for your interest in contributing to chann-pay-SendAm. chann-pay-SendAm is an open-source WhatsApp-first payments MVP (Stellar, direct-custody wallets) focused on making blockchain payments easier for mobile-first users.
 
 Contributions are welcome across product, engineering, documentation, testing, security, and Stellar ecosystem integrations.
 
@@ -9,7 +9,7 @@ By participating in this project you agree to abide by our [Code of Conduct](COD
 ## Project Scope
 ## Project Scope
 
-SendAm currently focuses on:
+chann-pay-SendAm currently focuses on:
 
 - WhatsApp-based wallet commands.
 - Direct-custody wallet creation on Stellar (testnet).
@@ -303,7 +303,7 @@ When contributing Stellar functionality:
 
 ## Documentation Contributions
 
-Documentation improvements are highly valued. Good documentation makes SendAm easier to review, fund, deploy, and extend.
+Documentation improvements are highly valued. Good documentation makes chann-pay-SendAm easier to review, fund, deploy, and extend.
 
 Useful docs contributions include:
 
@@ -349,4 +349,4 @@ Every issue and pull request is tagged with one or more labels. The full set:
 
 ## License
 
-By contributing to SendAm, you agree that your contributions will be licensed under the MIT License.
+By contributing to chann-pay-SendAm, you agree that your contributions will be licensed under the MIT License.

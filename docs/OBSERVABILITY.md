@@ -1,6 +1,6 @@
 # Production observability
 
-SendAm emits correlated JSON logs, Prometheus metrics, and redacted exception
+chann-pay-SendAm emits correlated JSON logs, Prometheus metrics, and redacted exception
 events from both HTTP requests and BullMQ jobs. The implementation has no
 external telemetry SDK dependency: Prometheus scrapes the API, and exceptions
 are delivered to the configured HTTPS error-monitoring or alert-router webhook.
@@ -11,7 +11,7 @@ are delivered to the configured HTTPS error-monitoring or alert-router webhook.
 SERVICE_NAME=sendam-api
 RELEASE_SHA=<immutable deployment commit>
 METRICS_TOKEN=<random value, at least 32 characters>
-ERROR_MONITOR_WEBHOOK_URL=https://alerts.example.com/sendam
+ERROR_MONITOR_WEBHOOK_URL=https://chann-pay/chann-pay-SendAm
 ERROR_MONITOR_TOKEN=<optional bearer credential>
 ERROR_MONITOR_TIMEOUT_MS=3000
 ```

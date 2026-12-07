@@ -1,30 +1,30 @@
-# Stellar SEP-1 Discovery Configuration for SendAm
+# Stellar SEP-1 Discovery Configuration for chann-pay-SendAm
 # Specification: https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0001.md
 
 VERSION = "2.0.0"
 NETWORK_PASSPHRASE = "Test SDF Network ; September 2015"
-FEDERATION_SERVER = "https://api.sendam.app/api/federation"
-AUTH_SERVER = "https://api.sendam.app/api/auth"
-WEB_AUTH_ENDPOINT = "https://api.sendam.app/api/auth"
+FEDERATION_SERVER = "https://api.chann-pay-SendAm.app/api/federation"
+AUTH_SERVER = "https://api.chann-pay-SendAm.app/api/auth"
+WEB_AUTH_ENDPOINT = "https://api.chann-pay-SendAm.app/api/auth"
 SIGNING_KEY = "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5"
 HORIZON_URL = "https://horizon-testnet.stellar.org"
-KYC_SERVER = "https://api.sendam.app/api/compliance"
+KYC_SERVER = "https://api.chann-pay-SendAm.app/api/compliance"
 
 [DOCUMENTATION]
-ORG_NAME = "SendAm"
-ORG_DBA = "SendAm"
-ORG_URL = "https://sendam.app"
-ORG_LOGO = "https://sendam.app/logo-sent.svg"
+ORG_NAME = "chann-pay-SendAm"
+ORG_DBA = "chann-pay-SendAm"
+ORG_URL = "https://chann-pay-SendAm.app"
+ORG_LOGO = "https://chann-pay-SendAm.app/logo-sent.svg"
 ORG_DESCRIPTION = "WhatsApp-first Stellar remittance and payment bridge for Africa"
-ORG_OFFICIAL_EMAIL = "support@sendam.app"
-ORG_SUPPORT_EMAIL = "support@sendam.app"
-ORG_GITHUB = "https://github.com/EF-CHAIN/SendAm"
+ORG_OFFICIAL_EMAIL = "support@chann-pay-SendAm.app"
+ORG_SUPPORT_EMAIL = "support@chann-pay-SendAm.app"
+ORG_GITHUB = "https://github.com/chann-pay/chann-pay-SendAm"
 ORG_TWITTER = "@SendAmApp"
 
 [[PRINCIPALS]]
-name = "SendAm Operations"
-email = "support@sendam.app"
-github = "https://github.com/EF-CHAIN/SendAm"
+name = "chann-pay-SendAm Operations"
+email = "support@chann-pay-SendAm.app"
+github = "https://github.com/chann-pay/chann-pay-SendAm"
 
 [[CURRENCIES]]
 code = "USDC"

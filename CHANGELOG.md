@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to SendAm are documented in this file.
+All notable changes to chann-pay-SendAm are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
@@ -13,10 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - API logger and HTTP access log redact Stellar secret keys, PINs and phone numbers through the shared `middlewares/redactPii` module (#1020).
 - API exports Prometheus metrics `stellar_tx_submission_duration_seconds`, `stellar_tx_result_total{result}`, `stellar_tx_failure_codes_total{code}`, `stellar_fee_charged_stroops_total` and `stellar_base_fee_stroops`, with a `SendAmStellarSubmissionFailureRateHigh` alert at more than 2% failures over 5 minutes (#1019).
 - Opt-in OpenTelemetry tracing (`OTEL_EXPORTER_OTLP_ENDPOINT`) across Express, HTTP, Prisma, pg, BullMQ and Horizon submission, with `traceparent` propagated from the WhatsApp webhook through the queue to the Stellar transaction (#1018).
-- `@sendam/shared` logger keeps the last 100 entries in an in-memory ring buffer, with `logger.getRecentLogs()`, `logger.downloadLogs()` and `logger.clearLogs()` for support tickets (#811).
-- `@sendam/shared` `StellarAddress` component renders `GABC...WXYZ` with a full-address tooltip and one-click copy (#808).
-- `@sendam/shared` `formatRelativeTime` ("Just now", "5m ago", "2h ago", absolute after 24 hours) with live `subscribeRelativeTime` ticks and a `useRelativeTime` hook (#805).
-- `@sendam/shared` `normalizeError` now returns `{ title, message, code }` and understands HTTP statuses, network failures, timeouts and Stellar Horizon result codes (#810).
+- `@chann-pay-SendAm/shared` logger keeps the last 100 entries in an in-memory ring buffer, with `logger.getRecentLogs()`, `logger.downloadLogs()` and `logger.clearLogs()` for support tickets (#811).
+- `@chann-pay-SendAm/shared` `StellarAddress` component renders `GABC...WXYZ` with a full-address tooltip and one-click copy (#808).
+- `@chann-pay-SendAm/shared` `formatRelativeTime` ("Just now", "5m ago", "2h ago", absolute after 24 hours) with live `subscribeRelativeTime` ticks and a `useRelativeTime` hook (#805).
+- `@chann-pay-SendAm/shared` `normalizeError` now returns `{ title, message, code }` and understands HTTP statuses, network failures, timeouts and Stellar Horizon result codes (#810).
 - `docs/SECRET-SCANNING.md` has a "Run It Locally" section with the exact gitleaks install, self-test and scan commands (#466).
 - Landing `Navbar`: below the `md` breakpoint a hamburger button (`aria-expanded`, `aria-controls`, `aria-label`) opens an accessible slide-out drawer with a backdrop, the section and onboarding links and the WhatsApp CTA. The drawer traps focus, closes on Escape, backdrop click or link click (smooth-scrolling to the section), locks page scroll while open and returns focus to the toggle (#493).
 - Automated accessibility coverage for the admin dashboard: jest-axe scans
@@ -83,7 +83,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - All "Mongo-backed rate limiting" references corrected to "PostgreSQL-backed".
   - "Unit-only test suite" claim corrected; integration tests now documented.
   - "XLM only / no anchor-asset support" claim corrected; USDC is built.
-  - Repository comparison links corrected to `EF-CHAIN/SendAm`.
+  - Repository comparison links corrected to `chann-pay/chann-pay-SendAm`.
   - Monorepo structure updated to include `apps/chat-sim`.
   - ROADMAP status vocabulary extended with `Configured` and `Approved` stages.
 
@@ -133,5 +133,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Continuous integration: backend tests plus frontend lint and build on every
   pull request.
 
-[Unreleased]: https://github.com/EF-CHAIN/SendAm/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/EF-CHAIN/SendAm/releases/tag/v1.0.0
+[Unreleased]: https://github.com/chann-pay/chann-pay-SendAm/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/chann-pay/chann-pay-SendAm/releases/tag/v1.0.0

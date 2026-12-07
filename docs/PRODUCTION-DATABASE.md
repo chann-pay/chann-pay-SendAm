@@ -1,6 +1,6 @@
 # Production PostgreSQL runbook
 
-SendAm supports a managed PostgreSQL service such as Neon through
+chann-pay-SendAm supports a managed PostgreSQL service such as Neon through
 `DATABASE_URL`, or a self-hosted PostgreSQL 16 instance provisioned by
 `docker-compose.production.yml`. A managed service with automated point-in-time
 recovery, multi-zone availability, TLS, and provider monitoring is preferred.
@@ -10,7 +10,7 @@ recovery, multi-zone availability, TLS, and provider monitoring is preferred.
 The API receives one secret:
 
 ```text
-DATABASE_URL=postgresql://USER:PASSWORD@HOST/sendam?sslmode=require
+DATABASE_URL=postgresql://USER:PASSWORD@chann-pay/chann-pay-SendAm?sslmode=require
 DATABASE_CA="-----BEGIN CERTIFICATE-----...-----END CERTIFICATE-----"
 DATABASE_POOL_MAX=10
 DATABASE_CONNECTION_TIMEOUT_MS=5000

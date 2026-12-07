@@ -2,7 +2,7 @@
 name = "sendam-contract-common"
 version = "0.1.0"
 edition = "2021"
-description = "Common governance, upgrade, and security primitives for SendAm Soroban contracts"
+description = "Common governance, upgrade, and security primitives for chann-pay-SendAm Soroban contracts"
 license = "MIT"
 
 [lib]

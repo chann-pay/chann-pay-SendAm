@@ -13,11 +13,11 @@ route:
 receivers:
   - name: sendam-operations
     webhook_configs:
-      - url: https://alerts.example.com/sendam/operations
+      - url: https://chann-pay/chann-pay-SendAm/operations
         send_resolved: true
   - name: sendam-on-call
     webhook_configs:
-      - url: https://alerts.example.com/sendam/on-call
+      - url: https://chann-pay/chann-pay-SendAm/on-call
         send_resolved: true
 
 inhibit_rules:

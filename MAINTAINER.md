@@ -1,6 +1,6 @@
 # MAINTAINER.md
 
-This document describes the maintainer responsibilities, release process, and triage procedures for SendAm.
+This document describes the maintainer responsibilities, release process, and triage procedures for chann-pay-SendAm.
 
 ## Maintainer Responsibilities
 

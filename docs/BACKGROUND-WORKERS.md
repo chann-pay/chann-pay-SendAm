@@ -1,6 +1,6 @@
 # Background worker deployment
 
-SendAm has two independently managed process types:
+chann-pay-SendAm has two independently managed process types:
 
 - `npm start --workspace=apps/api` runs the HTTP API. It validates webhooks and
   enqueues jobs, but never imports or starts a processor or poller.

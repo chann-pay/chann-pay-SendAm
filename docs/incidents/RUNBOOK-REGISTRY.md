@@ -74,7 +74,7 @@ for alert-to-runbook mapping; these are the deeper references behind it.
 |----------|----------------|--------------------------|
 | [Operator Recovery Playbook](../OPERATOR-RECOVERY-PLAYBOOK.md) | Severity levels, escalation, and the incident response procedures every alert above links into | All alerts |
 | [Background worker deployment](../BACKGROUND-WORKERS.md) | How the queue workers are configured, deployed, and identified per replica | `SendAmWorkerDown`, `SendAmWorkerNotReady`, `SendAmWorkerHeartbeatStale`, queue alerts |
-| [Production observability](../OBSERVABILITY.md) | Telemetry contract, monitoring ownership, operator recovery and rollback | All `SendAm*` alerts |
+| [Production observability](../OBSERVABILITY.md) | Telemetry contract, monitoring ownership, operator recovery and rollback | All `chann-pay-SendAm*` alerts |
 | [Production PostgreSQL runbook](../PRODUCTION-DATABASE.md) | Database configuration, rollout, monitoring, rollback and recovery, and restore-verification drills | `SendAmDatabaseHealthDegraded` |
 | [Production WhatsApp webhook](../PRODUCTION-WHATSAPP-WEBHOOK.md) | Webhook credentials, ownership and rollout | `SendAmQueueLagHigh`, `SendAmQueueFailures` |
 | [Wallet provisioning recovery](../wallet-provisioning.md) | Recovering failed wallet creation, funding and trustline stages | Wallet incidents (Playbook §3) |

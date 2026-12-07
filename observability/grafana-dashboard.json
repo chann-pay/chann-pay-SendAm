@@ -100,11 +100,11 @@
     }
   ],
   "schemaVersion": 39,
-  "tags": ["sendam", "production"],
+  "tags": ["chann-pay-SendAm", "production"],
   "templating": { "list": [] },
   "time": { "from": "now-6h", "to": "now" },
   "timezone": "browser",
-  "title": "SendAm Production",
+  "title": "chann-pay-SendAm Production",
   "uid": "sendam-production",
   "version": 1
 }

@@ -1,8 +1,8 @@
 {
-  "name": "sendam",
+  "name": "chann-pay-SendAm",
   "version": "1.0.0",
   "license": "MIT",
-  "description": "SendAm - WhatsApp-based Stellar payment MVP",
+  "description": "chann-pay-SendAm - WhatsApp-based Stellar payment MVP",
   "homepage": "https://send-am-web.vercel.app/",
   "workspaces": [
     "apps/*",
