@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Scaffold transferred into `chann-pay` with full git history; workflows and inherited automation intentionally excluded.
+- Repository references updated to `chann-pay-SendAm` across documentation and code.
+
 All notable changes to chann-pay-SendAm are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
